@@ -1,6 +1,7 @@
 # API
 
 **Name**: Jamaat Screening REST API
+
 **Dev URL**: `http://jamaat-screening.moohh.xyz`
 
 ## Reference
