@@ -1,7 +1,7 @@
 # API
 
-||Name||Jamaat Screening REST API|
-||Dev URL|||
+|Name|Jamaat Screening REST API|
+|Dev URL|
 
 ## Reference
 
