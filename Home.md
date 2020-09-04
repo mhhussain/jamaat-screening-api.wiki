@@ -8,7 +8,7 @@ An API is deployed to a Vultr server and is accepting requests. The API is editi
 
 Note - this is NOT the main spreadsheet used by the jamaat.
 
-To post to the api:
+To post to the api endpoint: `http://jamaat-screening.moohh.xyz:5000/api/screening`
 
 Via terminal
 
