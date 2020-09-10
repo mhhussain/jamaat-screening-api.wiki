@@ -4,7 +4,7 @@ Welcome to the jamaat-screening-api wiki!
 
 ## Current State
 
-An API is deployed to a Vultr server and is accepting requests. The API is editing this (shared) Google Sheet: https://docs.google.com/spreadsheets/d/1EDyH6q_Iw3NMcAQciv2qy6GtEm5645lm-_iR4IcELMQ/edit?usp=sharing
+An API is deployed to a Vultr server and is accepting requests. The API is editing this (shared) Google Sheet: https://docs.google.com/spreadsheets/d/1Be1W22sQ4Rliq5rrJJBEqWfWRog6Ukct09t0f8d5UOY/edit#gid=0
 
 Note - this is NOT the main spreadsheet used by the jamaat.
 
