@@ -24,9 +24,9 @@ fetch('http://jamaat-screening.moohh.xyz:5000/api/screening', {
     headers: {
         'Content-Type': 'application/json',
     },
-    body: {
+    body: JSON.stringify({
         "name": "yname",
         "risk": "high"
-    }
+    }),
 });
 ```
