@@ -6,7 +6,7 @@ Welcome to the jamaat-screening-api wiki!
 
 An API is deployed to a Vultr server and is accepting requests. The API is editing this (shared) Google Sheet: https://docs.google.com/spreadsheets/d/1Be1W22sQ4Rliq5rrJJBEqWfWRog6Ukct09t0f8d5UOY/edit#gid=0
 
-Note - this is NOT the main spreadsheet used by the jamaat.
+Note - THIS IS THE MAIN spreadsheet used by the Jamaat.
 
 To post to the api endpoint: `http://jamaat-screening.moohh.xyz:5000/api/screening`
 
