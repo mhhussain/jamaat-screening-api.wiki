@@ -1,4 +1,4 @@
-# Home
+# Jamaat Screening API
 
 Welcome to the jamaat-screening-api wiki!
 
